@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Catálogo | Los Santos Garage</title><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<header><div class="topo"><a class="logo" href="index.html">Los Santos Garage</a><nav aria-label="Principal"><ul><li><a href="index.html">Garagem</a></li><li><a href="oficina.html">Oficina</a></li><li><a href="extrato.html">Extrato</a></li></ul></nav><p class="hud"><span>Saldo</span><output id="grana">$0</output></p></div></header>
+<main>
+<h1>Catálogo de carros</h1>
+<p>Painel do administrador. Os carros cadastrados aqui ficam disponíveis para os jogadores comprarem na garagem.</p>
+<section aria-labelledby="t-form">
+<h2 id="t-form">Cadastrar carro</h2>
+<form id="form-modelo" novalidate>
+<input type="hidden" name="mid">
+<div class="form-grid">
+<label>Nome<input name="nome" autocomplete="off"><small class="erro" data-erro="nome"></small></label>
+<label>Classe<select name="classe"></select><small class="erro" data-erro="classe"></small></label>
+<label>Preço (US$)<input name="preco" type="number" min="1000"><small class="erro" data-erro="preco"></small></label>
+</div>
+<div class="acoes"><button type="submit">Salvar carro</button><button type="button" class="sec" id="btn-cancelar">Limpar</button></div>
+</form>
+</section>
+<section aria-labelledby="t-lista">
+<h2 id="t-lista">Carros à venda <small id="contagem"></small></h2>
+<div class="filtros"><label>Buscar<input type="search" id="busca" placeholder="Nome ou classe"></label></div>
+<div id="lista-modelos" class="grid"></div>
+</section>
+<section aria-labelledby="t-u">
+<h2 id="t-u">Jogadores cadastrados</h2>
+<table><thead><tr><th>Jogador</th><th>Ações</th></tr></thead><tbody id="corpo"></tbody></table>
+</section>
+</main>
+<footer><p>Projeto Final de Desenvolvimento Web-Cliente, UTFPR Ponta Grossa</p></footer>
+<script src="js/common.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+:root{--fundo:#0b0c0f;--painel:#16181d;--linha:#2b2f38;--ouro:#f5a300;--grana:#6bd45a;--texto:#e8eaed;--mut:#8b93a1;--erro:#ff5a4d}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,"Segoe UI",Roboto,sans-serif;background:var(--fundo);color:var(--texto);line-height:1.5}
+h1,h2,h3,.logo,button,.btn,th,.hud{font-family:Impact,"Arial Narrow Bold","Arial Narrow",sans-serif;text-transform:uppercase;letter-spacing:.04em;font-weight:400}
+header{background:#000;border-bottom:3px solid var(--ouro);position:sticky;top:0;z-index:5}
+.topo,main{max-width:1100px;margin:auto;padding:.7rem 1rem}
+.topo{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;align-items:center}
+.logo{color:var(--ouro);font-size:1.5rem;text-decoration:none}
+nav{flex:1}nav ul{list-style:none;display:flex;flex-wrap:wrap;gap:.25rem;margin:0;padding:0}
+nav a{color:var(--mut);text-decoration:none;padding:.4rem .8rem;display:block;text-transform:uppercase;font-size:.9rem;letter-spacing:.05em}
+nav a:hover{color:#fff}nav a[aria-current=page]{background:var(--ouro);color:#000}
+.hud{margin:0;font-size:1.5rem;color:var(--grana);text-shadow:2px 2px 0 #000}
+.hud span{color:var(--mut);font-size:.9rem;margin-right:.5rem}
+main{padding-bottom:3rem}
+h1{font-size:2.2rem;margin:.6rem 0 1rem}h2{font-size:1.2rem;margin:0 0 .8rem;color:var(--ouro)}
+a{color:var(--ouro)}
+section{background:var(--painel);border:1px solid var(--linha);border-left:4px solid var(--ouro);padding:1.2rem;margin-bottom:1.2rem}
+.grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fill,minmax(270px,1fr))}
+.form-grid{display:grid;gap:.9rem;grid-template-columns:repeat(auto-fit,minmax(170px,1fr))}
+.oficina{display:grid;gap:1.2rem;grid-template-columns:1.1fr 1fr}.oficina section{margin:0}
+label{display:flex;flex-direction:column;font-size:.85rem;font-weight:600;gap:.25rem}
+label.check{flex-direction:row;align-items:center;align-self:end}
+input,select{font:inherit;padding:.55rem .6rem;border:1px solid var(--linha);background:#0e1013;color:var(--texto);width:100%}
+input[type=color]{padding:.15rem;height:2.4rem}input[type=checkbox]{width:auto}
+:focus-visible{outline:3px solid var(--ouro);outline-offset:1px}
+.invalido{border-color:var(--erro)}small.erro{color:var(--erro);font-weight:400;min-height:1.1em}
+button,.btn{cursor:pointer;border:0;padding:.5rem 1rem;background:var(--ouro);color:#000;font-size:1rem;text-decoration:none;display:inline-block}
+button:hover,.btn:hover{background:#ffc43d}
+.sec{background:#2b2f38;color:var(--texto)}.sec:hover{background:#3a3f4b}
+.perigo{background:var(--erro)}.perigo:hover{background:#ff7d72}
+.acoes{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.8rem}
+.filtros{display:flex;gap:.8rem;flex-wrap:wrap;margin-bottom:1rem}.filtros label{flex:1 1 170px}
+.card{border:1px solid var(--linha);padding:1rem;background:#101216}
+.card h3{margin:.6rem 0 .2rem;font-size:1.3rem}.card p{margin:.15rem 0;color:var(--mut);font-size:.9rem}
+.palco{background:radial-gradient(ellipse at 50% 100%,#2d333f,#0e1013 72%);border:1px solid var(--linha);padding:.8rem}
+.palco svg{width:100%;height:auto;display:block}
+.placa{display:inline-block;background:#fff;color:#111;border-top:9px solid #003a8f;padding:0 .6rem;font:700 1.1rem/1.4 ui-monospace,Consolas,monospace;letter-spacing:.15em}
+.grana,.ganho{color:var(--grana)}.gasto{color:var(--erro)}.card .grana{font-weight:700}
+.barra{background:#2b2f38;height:10px;margin:.3rem 0 .8rem}.barra i{display:block;height:100%;background:var(--ouro);transition:width .3s}
+table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:.6rem;border-bottom:1px solid var(--linha)}
+.vazio{text-align:center;color:var(--mut);padding:1rem}
+#toast{position:fixed;bottom:1rem;left:50%;transform:translateX(-50%);background:var(--ouro);color:#000;font-weight:700;padding:.7rem 1.2rem;opacity:0;transition:opacity .3s;pointer-events:none}#toast.on{opacity:1}
+footer{text-align:center;color:var(--mut);font-size:.85rem;padding:1rem}
+@media(max-width:800px){.oficina{grid-template-columns:1fr}}
+@media(max-width:700px){
+table,thead,tbody,tr,td{display:block}thead{display:none}
+tr{border:1px solid var(--linha);margin-bottom:.8rem;padding:.3rem}
+td{border:0;display:flex;justify-content:space-between;gap:1rem}td::before{content:attr(data-label);font-weight:600;color:var(--mut)}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+#sair{padding:.3rem .8rem;font-size:.9rem}

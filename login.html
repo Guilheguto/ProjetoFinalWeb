@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Entrar | Los Santos Garage</title><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<header><div class="topo"><a class="logo" href="login.html">Los Santos Garage</a></div></header>
+<main>
+<h1>Bem-vindo a Los Santos</h1>
+<div class="oficina">
+<section aria-labelledby="t-login">
+<h2 id="t-login">Entrar</h2>
+<form id="form-login" novalidate>
+<div class="form-grid">
+<label>Usuário<input name="usuario" autocomplete="username"><small class="erro" data-erro="usuario"></small></label>
+<label>Senha<input name="senha" type="password" autocomplete="current-password"><small class="erro" data-erro="senha"></small></label>
+</div>
+<div class="acoes"><button type="submit">Entrar</button></div>
+</form>
+<p class="vazio">Admin padrão: <strong>admin</strong> / <strong>admin123</strong></p>
+</section>
+<section aria-labelledby="t-cad">
+<h2 id="t-cad">Criar conta de jogador</h2>
+<form id="form-cadastro" novalidate>
+<div class="form-grid">
+<label>Usuário<input name="usuario" autocomplete="username"><small class="erro" data-erro="usuario"></small></label>
+<label>Senha<input name="senha" type="password" autocomplete="new-password"><small class="erro" data-erro="senha"></small></label>
+<label>Confirmar senha<input name="confirma" type="password" autocomplete="new-password"><small class="erro" data-erro="confirma"></small></label>
+</div>
+<div class="acoes"><button type="submit">Criar conta</button></div>
+</form>
+</section>
+</div>
+</main>
+<footer><p>Projeto Final de Desenvolvimento Web-Cliente, UTFPR Ponta Grossa</p></footer>
+<script src="js/common.js"></script>
+<script src="js/login.js"></script>
+</body>
+</html>

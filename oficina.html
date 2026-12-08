@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Oficina | Los Santos Garage</title><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<header><div class="topo"><a class="logo" href="index.html">Los Santos Garage</a><nav aria-label="Principal"><ul><li><a href="index.html">Garagem</a></li><li><a href="oficina.html">Oficina</a></li><li><a href="extrato.html">Extrato</a></li></ul></nav><p class="hud"><span>Saldo</span><output id="grana">$0</output></p></div></header>
+<main>
+<h1>Oficina</h1>
+<p id="aviso" class="vazio" hidden>Compre um veículo na <a href="index.html">garagem</a> antes de personalizar.</p>
+<section aria-labelledby="t-v"><h2 id="t-v">Veículo</h2><label>Escolha o veículo<select id="sel-veiculo"></select></label></section>
+<div class="oficina">
+<section aria-labelledby="t-prev"><h2 id="t-prev">Prévia</h2><div class="palco" id="palco"></div>
+<p>Potência <strong id="cv"></strong></p><div class="barra"><i id="barra-cv"></i></div>
+<p>Custo desta modificação <strong class="grana" id="custo-total"></strong></p></section>
+<section aria-labelledby="t-form"><h2 id="t-form">Novo visual</h2>
+<form id="form-build" novalidate>
+<input type="hidden" name="bid">
+<div class="form-grid">
+<label>Nome do visual<input name="nome" autocomplete="off"><small class="erro" data-erro="nome"></small></label>
+<label>Cor da pintura ($1,500)<input type="color" name="cor" value="#8a8f98"></label>
+<label>Rodas<select name="rodas"></select></label>
+<label>Spoiler<select name="spoiler"></select></label>
+<label>Neon<select name="neon"></select></label>
+<label>Vidros<select name="vidro"></select></label>
+<label>Motor <output id="motor-n"></output><input type="range" name="motor" min="0" max="4" value="0"></label>
+<label class="check"><input type="checkbox" name="turbo"> Turbo ($25,000)</label>
+</div>
+<div class="acoes"><button type="submit">Salvar e aplicar</button><button type="button" class="sec" id="btn-cancelar">Limpar</button></div>
+</form></section>
+</div>
+<section aria-labelledby="t-b"><h2 id="t-b">Visuais salvos</h2><div id="lista-builds" class="grid"></div></section>
+</main>
+<footer><p>Projeto Final de Desenvolvimento Web-Cliente, UTFPR Ponta Grossa</p></footer>
+<script src="js/common.js"></script>
+<script src="js/oficina.js"></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Garagem | Los Santos Garage</title><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<header><div class="topo"><a class="logo" href="index.html">Los Santos Garage</a><nav aria-label="Principal"><ul><li><a href="index.html">Garagem</a></li><li><a href="oficina.html">Oficina</a></li><li><a href="extrato.html">Extrato</a></li></ul></nav><p class="hud"><span>Saldo</span><output id="grana">$0</output></p></div></header>
+<main>
+<h1>Sua garagem</h1>
+<section aria-labelledby="t-form">
+<h2 id="t-form">Comprar veículo</h2>
+<form id="form-veiculo" novalidate>
+<input type="hidden" name="vid">
+<div class="form-grid">
+<label>Nome<input name="nome" autocomplete="off"><small class="erro" data-erro="nome"></small></label>
+<label>Classe<select name="classe"></select><small class="erro" data-erro="classe"></small></label>
+<label>Placa<input name="placa" maxlength="8" placeholder="LSC1A01"><small class="erro" data-erro="placa"></small></label>
+<label>Preço (US$)<input name="preco" type="number" min="1000"><small class="erro" data-erro="preco"></small></label>
+</div>
+<div class="acoes"><button type="submit">Salvar veículo</button><button type="button" class="sec" id="btn-cancelar">Limpar</button></div>
+</form>
+</section>
+<section aria-labelledby="t-lista">
+<h2 id="t-lista">Veículos <small id="contagem"></small></h2>
+<div class="filtros">
+<label>Buscar<input type="search" id="busca" placeholder="Nome ou placa"></label>
+<label>Classe<select id="f-classe"></select></label>
+<label>Ordenar por<select id="ordem"><option value="nome:asc">Nome (A-Z)</option><option value="preco:desc">Mais caros</option><option value="preco:asc">Mais baratos</option></select></label>
+</div>
+<div id="lista-veiculos" class="grid"></div>
+</section>
+</main>
+<footer><p>Projeto Final de Desenvolvimento Web-Cliente, UTFPR Ponta Grossa</p></footer>
+<script src="js/common.js"></script>
+<script src="js/garagem.js"></script>
+</body>
+</html>
